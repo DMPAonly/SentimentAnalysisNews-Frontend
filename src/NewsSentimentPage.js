@@ -12,7 +12,8 @@ export default function NewsSentimentPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("http://127.0.0.1:5000/api/news")
+    //fetch("http://127.0.0.1:5000/api/news")
+      fetch("https://sentimentanalysisnews-backend.onrender.com/api/news")//added
       .then((res) => res.json())
       .then((data) => {
         setArticles(data);
